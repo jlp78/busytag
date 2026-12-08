@@ -1,0 +1,3 @@
+# Busy Tag status display: allow the logged-in user to open the serial port
+# and keep ModemManager from probing it.
+SUBSYSTEM=="tty", ATTRS{idVendor}=="303a", ATTRS{idProduct}=="81df", MODE="0660", TAG+="uaccess", ENV{ID_MM_DEVICE_IGNORE}="1"
